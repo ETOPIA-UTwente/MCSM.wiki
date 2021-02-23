@@ -12,3 +12,5 @@ Inrush currents as well as other transient switching events may cause electromag
 The code in this repository contains software and setup instructions to enable other to assemble this device as well as operate it
 
 Overview:
+
+![](https://github.com/ETOPIA-UTwente/MCSM/blob/main/components.png)
